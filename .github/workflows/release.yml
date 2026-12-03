@@ -107,7 +107,7 @@ jobs:
         run: |
           sha256sum -- *.zip > SHA256SUMS
           cat SHA256SUMS
-      - uses: softprops/action-gh-release@v3.0.4
+      - uses: softprops/action-gh-release@v3.0.5
         with:
           body_path: notes.md
           files: |
